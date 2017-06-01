@@ -1,0 +1,1 @@
+Welcome to SQLServer 2017 CTP2.1 Linguistic Review
