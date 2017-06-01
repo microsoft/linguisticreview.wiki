@@ -10,12 +10,15 @@ We will provide the screen captures from the localized versions of SQL Server as
 
 ### Scope
 The screen captures are based on SQL Server 2017 CTP2.1 release and mainly for SQL Server 2017 10 localized languages. Some components like Master Data Services are localized for additional languages and the capture for these languages are available for review
-Components covered in this linguistic review
-* SQL Server 2017 non-SSMS components 
-(Configuration, Data Quality Services, Integration Services, Master Data Services, SQL Server R Services, Tools)
-* SQL Server on Linux
-* SSMS(AlwaysOnHighAvailability, AnalysisServices, Connectivity, DataTierApplication, DatabaseManagement, Index, IntegrationServices, Management, Polybase, SQLAgent, Security, ServerObject, ServerManagement, Tools, VSShell)
-* SSMS for SQL Server on Linux
+
+**Components covered in this linguistic review**
+ 
+|Deliverables|Component| 
+|--------|--------|   
+|SQL Server 2017 non-SSMS components|Configuration, Data Quality Services, Integration Services, Master Data Services, SQL Server R Services, Tools|  
+|SQL Server on Linux|--------|  
+|SSMS|AlwaysOnHighAvailability, AnalysisServices, Connectivity, DataTierApplication, DatabaseManagement, Index, IntegrationServices, Management, Polybase, SQLAgent, Security, ServerObject, ServerManagement, Tools, VSShell|
+|SSMS for SQL Server on Linux|--------|  
 
 
 
