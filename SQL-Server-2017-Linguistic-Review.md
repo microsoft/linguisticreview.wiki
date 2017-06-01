@@ -4,8 +4,8 @@ If you are fluent in one of the following languages French, Italian, German, Spa
 
 
 ### How to Participate
-* You will need to download the OTP capture viewer
-* You will also need to download the screen captures for the language you want to review as well as the English capture 
+* You will need to download the [OTP Capture Viewer](https://github.com/Microsoft/linguisticreview/tree/master/OTPCaptureViewer)
+* You will also need to download the [screen captures](https://github.com/Microsoft/linguisticreview/tree/master/SQL%20Server%202017/CTP2.1) for the language you want to review as well as the English captures
 
 
 
