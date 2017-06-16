@@ -21,7 +21,7 @@ Open Test Platform (OTP) Capture Viewer is an integrated tool for uploading, rev
 6. Next to the "Reference Capture Folder" box, click the "..." button  > Select the language you want as a reference, e.g. English > Click OK
 <br>![Reference Capture Folder](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPReferenceCaptureFolder.jpg)
 7. Next to the "Log Folder", click the "..." button > Select the folder you want to store the reviewed screenshots, e.g. c:\LinguisticReviewLog
-<br>
+<br>![Browse for Folder](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPBrowseForFolder.jpg)
 8. Select the checkbox "Save reference capture side by side with review capture" if you want to save your settings.
 9. Click "OK"
 
