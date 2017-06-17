@@ -1,5 +1,5 @@
 
-**We welcome our community to provide feedback on the linguistic quality of the localized versions of our products!**
+# Linguistic Reviews
 We conduct Linguistic Reviews to improve the translation quality. We invite our community to contribute to the review and provide feedback and suggestion to improve the translation quality
 
 ### Process
