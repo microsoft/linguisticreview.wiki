@@ -16,6 +16,7 @@ Open Test Platform (OTP) Capture Viewer is an integrated tool for uploading, rev
 3. Click the Settings icon at the top left corner
 <br>![Settings Icon](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPSettingsIcon.jpg)
 4. Copy your GitHub's Personal access tokens and paste into "Github Access Token" box > Click "Connect" button > Wait for the confirmation that you are connected to GitHub.
+<br>![OTP Connection Confirmation](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPConnected.jpg)
 5. Next to the "Review Capture Folder" box, click the "..." button > Select the language you want to review, e.g. French > Click OK
 <br>![Review Capture Folder](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPReviewCaptureFolder.jpg)
 6. Next to the "Reference Capture Folder" box, click the "..." button  > Select the language you want as a reference, e.g. English > Click OK
