@@ -1,2 +1,27 @@
 ## Running OTP Capture Viewer
 Please make sure the tool is set up before you start reviewing the screenshots.
+1. Click the "Start" icon
+2. The screenshot for reviewing in on the left, the right screenshot is for reference. The Issues box contains the issues that have been reported for that screenshot.
+## How to review
+1. There are 3 states for each screenshot: Not Reviewed, Pass, and Fail. 
+2. Users cannot change the state of a screenshot once it is marked as Pass or Fail.  
+3. Click √ to mark as Pass. The next screenshot will be loaded. 
+4. Click X to mark as Fail. 
+5. When a screenshot is marked as Fail, a Report an Issue dialog will pop up. An issue need to be filed to save the “Fail” state. The next screenshot will be loaded after the issue is submitted. 
+6. Review captures by using Previous and Next icons will not change the capture states. 
+7. Use Zoom out and Zoom in to display the screenshots properly. 
+## How to report issues
+There are two ways to report issues you find during capture review. 
+1. Click X, Report an Issue dialog will pop up. Input the title and description to submit the issue. 
+2. Click Report an issue icon in the toolbar. Report an Issue dialog will pop up. In this way, the capture state will not be changed and it will not automatically move to the next.  
+3. All of the issues that reported for this capture will be listed on the Issues pane with issue title, open by, issue state and the project milestone. The issue title will be prefix with Language and project name and be suffixed with capture name that for easy tracking. 
+4. Double click an issue item or click right context menu Open Issue to view/edit the issue on GitHub. 
+### Attach capture for issue 
+1. OTP Capture Viewer will not attach the capture to issue automatically. Open the issue and attach the capture in the GitHub. 
+2. Edit capture before attach to issue. 
+3. Save the capture to locale. Suggest keeping the capture id when rename it. The ID is unique and can use to track. 
+4. A message will pop up when you move next before save the changes. 
+### Check logs 
+1. The log will be generated under the log folder you set in the Settings dialog. When set fail or pass for the captures, the below two types of Result files will be generated.  
+2. The logs record the captures review result with information of  language, state, time, capture name. 
+3. If the Result.csv is open when set capture state, the file will not be updated. 
