@@ -1,7 +1,9 @@
 ## Running OTP Capture Viewer
 Please make sure the tool is set up before you start reviewing the screenshots.
-1. Click the "Start" icon
+1. Click the "Start" button
+<br>![Start Button](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPStartButton.jpg)
 2. The screenshot for reviewing in on the left, the right screenshot is for reference. The Issues box contains the issues that have been reported for that screenshot.
+<br>![Start Page](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPStartPage.jpg)
 ## How to review
 1. There are 3 states for each screenshot: Not Reviewed, Pass, and Fail. 
 2. Users cannot change the state of a screenshot once it is marked as Pass or Fail.  
