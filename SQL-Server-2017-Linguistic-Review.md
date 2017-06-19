@@ -5,15 +5,15 @@ We will provide the SQL Server 2017 CTP2.1 screen captures from the localized ve
 ### To start the linguistic review process check the steps listed [ here ](https://github.com/Microsoft/linguisticreview/wiki/Linguistic-Review#linguistic-review-process)
 
 ### Scope
-For the list of components and languages covered in this review please check the table below.
+This Linguistic review covers 10 languages: Chinese Simplified, Chinese Traditional, French,  German, Italian, Japanese, Korean, Portuguese Brazil, Russian, Spanish.
+
+The scope of this review is the following:
+* SQL Server 2017 on Windows(non-SSMS components) 
+* SSMS 
+* SQL Server 2017 on Linux
+* SSMS for SQL Server on Linux
  
-|Components|Language| 
-|--------|--------|   
-|SQL Server 2017 on Windows(non-SSMS components)|Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish|  
-|Master Data Services|Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish, czcheh, Danish, Finish, Greek, Hungarian, Dutch, Norwegian, Polish, Swedish, Portuguese, Turkish| 
-|SQL Server 2017 on Linux|Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish|  
-|SSMS|Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish|
-|SSMS for SQL Server on Linux|Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish|  
+
 
 
 
