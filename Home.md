@@ -1,4 +1,4 @@
-
+# Linguistic Review
 We conduct Linguistic Reviews to improve the translation quality. We invite our community to participate in Linguistic reviews, provide feedback to improve the translation quality.
 
 The review process is light weight and doesn't require any installation or download. The process will allow you to see the screen captures from the localized and English versions of the product side by side; add your feedback.  Your feedback will be tracked as GitHub issues. We will review and follow up your feedback.
