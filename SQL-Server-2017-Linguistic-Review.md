@@ -1,5 +1,5 @@
 ## Help us improve the translation quality of SQL Server 2017 by participating to the [Linguistic Review](https://github.com/Microsoft/linguisticreview/wiki). 
-If you are passionate about SQL Server and fluent in one of the languages Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil,  we invite you to join the linguistic review process and appreciate your feedback/suggestions on the translation quality
+If you are passionate about SQL Server and fluent in one of the languages Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish,  we invite you to join the linguistic review process and appreciate your feedback/suggestions on the translation quality
 
 ### How to Participate
 * You will need to download the [OTP Capture Viewer](https://github.com/Microsoft/linguisticreview/tree/master/OTPCaptureViewer)
