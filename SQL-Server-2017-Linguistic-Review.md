@@ -1,4 +1,4 @@
-## If you are passionate about SQL Server and would like to improve the linguistic quality, we invite you to participate in the linguistic review and provide your feedback/suggestions
+### If you are passionate about SQL Server and would like to improve the linguistic quality, we invite you to participate in the linguistic review and provide your feedback/suggestions
 
 ### Scope
 The screenshots provided for this linguistic review are based on SQL Server 2017 CTP2.1 release. For list of components and languages covered in this review please check the table below
