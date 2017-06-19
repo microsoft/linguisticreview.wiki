@@ -1,5 +1,4 @@
-## SQL Server 2017 localized versions are open for community feedback on linguistic and translation quality. 
-We will provide the screen captures from the localized versions of SQL Server as well as the English screen captures to view side by side and the tool to view them side by side. You can provide your feedback or suggestion from tool and we will track it as GitHub issues
+## SQL Server 2017 localized versions are open for Linguistic review. 
 
 ### How to Participate
 * You will need to download the [OTP Capture Viewer](https://github.com/Microsoft/linguisticreview/tree/master/OTPCaptureViewer)
