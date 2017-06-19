@@ -20,10 +20,12 @@ Please make sure the tool is set up before you start reviewing the screenshots.
 <br>![Zoom Buttons](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPZoomButtons.jpg)
 ## How to report issues
 There are two ways to report issues you find during capture review. 
-1. Click X, Report an Issue dialog will pop up. Input the title and description to submit the issue. 
-2. Click Report an issue icon in the toolbar. Report an Issue dialog will pop up. In this way, the capture state will not be changed and it will not automatically move to the next.  
-3. All of the issues that reported for this capture will be listed on the Issues pane with issue title, open by, issue state and the project milestone. The issue title will be prefix with Language and project name and be suffixed with capture name that for easy tracking. 
-4. Double click an issue item or click right context menu Open Issue to view/edit the issue on GitHub. 
+1. After clicking X, a "NewIssue" dialog will pop up. Provide a title and descriptions for the issue and click "Summit".
+or
+1. Click Report an issue icon in the toolbar. Report an Issue dialog will pop up. In this way, the capture state will not be changed and it will not automatically move to the next.  
+2. All of the issues that are reported via this tool will be posted in the [GitHub Issues tab](https://github.com/Microsoft/linguisticreview/issues). Each issue title will be prefixed with a language and a project name; and be suffixed with screen a capture filename for easy tracking.
+3. In the tool, the issues will be listed in the Issues box below the screen captures.
+<br>![Issues Box](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPIssuesBox.jpg) 
 ### Attach capture for issue 
 1. OTP Capture Viewer will not attach the capture to issue automatically. Open the issue and attach the capture in the GitHub. 
 2. Edit capture before attach to issue. 
