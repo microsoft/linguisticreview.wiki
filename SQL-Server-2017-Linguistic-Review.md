@@ -12,10 +12,6 @@ The screenshots provided for this linguistic review are based on SQL Server 2017
 |SQL Server 2017 on Linux|Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish|  
 |SSMS|Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish|
 |SSMS for SQL Server on Linux|Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish|  
-## Linguistic Review Process
-[1. Setup the review tool "OTP Capture Viewer"](https://github.com/Microsoft/linguisticreview/wiki/How-to-set-up-Open-Test-Platform-Capture-Viewer)
-
-[2. Run the review and provide the feedback](https://github.com/Microsoft/linguisticreview/wiki/How-to-run-OTP-Capture-Viewer-and-provide-feedback)
 
 
 
