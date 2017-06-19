@@ -8,11 +8,16 @@ Please make sure the tool is set up before you start reviewing the screenshots.
 1. The initial state of each screenshot is "Not Reviewed". The reviewed screenshots have either "Pass" or "Fail" state.
 <br>![Screenshot Status](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPReviewStatus.jpg)
 2. Users cannot change the state of a screenshot once it is marked as Pass or Fail.  
-3. To mark a screenshot as Pass, click √. Then, the next screenshot will be loaded. 
+3. To mark a screenshot as Pass, click √. Then, the next screenshot will be loaded.
+<br>![Pass Check](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPPassCheck.jpg) 
 4. If you find issues, click X to mark it as Fail. 
-5. When a screenshot is marked as Fail, a Report an Issue dialog will pop up. An issue need to be filed to save the “Fail” state. The next screenshot will be loaded after the issue is submitted. 
-6. Review captures by using Previous and Next icons will not change the capture states. 
-7. Use Zoom out and Zoom in to display the screenshots properly. 
+<br>![Fail Check](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPFailCheck.jpg)
+5. When a screenshot is marked as Fail, a "NewIssue" dialog which is used to report an issue will pop up. An issue need to be filed to save the “Fail” state. The next screenshot will be loaded after the issue is submitted.
+<br>![New Issue Dialog](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPNewIssueBox.jpg)
+6. Review captures by using Previous and Next buttons will not change the capture states. 
+<br>![Previous Next Buttons](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPPreviousNextButtons.jpg)
+7. Use Zoom out and Zoom in to display the screenshots properly.
+<br>![Zoom Buttons](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPZoomButtons.jpg)
 ## How to report issues
 There are two ways to report issues you find during capture review. 
 1. Click X, Report an Issue dialog will pop up. Input the title and description to submit the issue. 
