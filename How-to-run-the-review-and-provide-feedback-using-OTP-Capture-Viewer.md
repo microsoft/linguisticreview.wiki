@@ -1,5 +1,5 @@
 ## Running OTP Capture Viewer
-Please make sure the tool is set up before you start reviewing the screenshots.
+Please make sure the tool is set up before you start reviewing the screen captures.
 1. Click the "Start" button
 <br>![Start Button](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPStartButton.jpg)
 2. The screenshot for reviewing in on the left, the right screenshot is for reference. The Issues box contains the issues that have been reported for that screenshot.
