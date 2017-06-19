@@ -14,4 +14,4 @@ We will provide the screenshots for your product and the review tool "OTP Captur
  
 ### For a list of active projects, see below.
 
-* [[SQL Server 2017 Linguistic Review](https://github.com/Microsoft/linguisticreview/wiki/SQL-Server-2017-Linguistic-Review)]
+* [SQL Server 2017 Linguistic Review](https://github.com/Microsoft/linguisticreview/wiki/SQL-Server-2017-Linguistic-Review)
