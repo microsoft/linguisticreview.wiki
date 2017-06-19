@@ -7,7 +7,7 @@ The review process is very light weight and doesn't require any installation or 
 We will provide the screenshots for your product and the review tool "OTP Capture Viewer"
 
 ## Linguistic Review Process
-[1. Setup OTP Capture Viewer](https://github.com/Microsoft/linguisticreview/wiki/How-to-set-up-Open-Test-Platform-Capture-Viewer)
+[1. Setup the review tool "OTP Capture Viewer"](https://github.com/Microsoft/linguisticreview/wiki/How-to-set-up-Open-Test-Platform-Capture-Viewer)
 
 [2. Run the review and provide the feedback](https://github.com/Microsoft/linguisticreview/wiki/How-to-run-OTP-Capture-Viewer-and-provide-feedback)
 
