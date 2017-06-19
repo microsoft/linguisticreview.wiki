@@ -1,9 +1,9 @@
-## Help us improve the translation quality of SQL Server 2017 by participating to the [Linguistic Review](https://github.com/Microsoft/linguisticreview/wiki). 
-
-If you are passionate about SQL Server and fluent in one of the languages Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish,  we invite you to join the linguistic review process and appreciate your feedback/suggestions on the translation quality
-
 ### Scope
-The screenshots are based on SQL Server 2017 CTP2.1 release. and mainly for SQL Server 2017 10 localized languages. Some components like Master Data Services are localized for additional languages and the capture for these languages are available for review
+The screenshots provided for this linguistic review are based on SQL Server 2017 CTP2.1 release. We provide screenshots mainly for SQL Server 10 localized languages: Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Korean, Russian, Portuguese Brazil, Spanish. Master Data Services screenshots are available in more languages as it's localized czcheh, Danish, Finish, Greek, Hungarian, Dutch, Norwegian, Polish, Swedish, Portuguese, Turkish  to in addition to the 10 languages listed above 
+
+### To start the Linguistic review [ check the process ](https://github.com/Microsoft/linguisticreview/wiki)
+### Scope
+
 
 **Components covered in this linguistic review**
  
