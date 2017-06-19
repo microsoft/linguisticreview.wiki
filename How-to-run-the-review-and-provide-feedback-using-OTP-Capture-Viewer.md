@@ -5,10 +5,11 @@ Please make sure the tool is set up before you start reviewing the screenshots.
 2. The screenshot for reviewing in on the left, the right screenshot is for reference. The Issues box contains the issues that have been reported for that screenshot.
 <br>![Start Page](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPStartPage.jpg)
 ## How to review
-1. There are 3 states for each screenshot: Not Reviewed, Pass, and Fail. 
+1. The initial state of each screenshot is "Not Reviewed". The reviewed screenshots have either "Pass" or "Fail" state.
+<br>![Screenshot Status](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPReviewStatus.jpg)
 2. Users cannot change the state of a screenshot once it is marked as Pass or Fail.  
-3. Click √ to mark as Pass. The next screenshot will be loaded. 
-4. Click X to mark as Fail. 
+3. To mark a screenshot as Pass, click √. Then, the next screenshot will be loaded. 
+4. If you find issues, click X to mark it as Fail. 
 5. When a screenshot is marked as Fail, a Report an Issue dialog will pop up. An issue need to be filed to save the “Fail” state. The next screenshot will be loaded after the issue is submitted. 
 6. Review captures by using Previous and Next icons will not change the capture states. 
 7. Use Zoom out and Zoom in to display the screenshots properly. 
