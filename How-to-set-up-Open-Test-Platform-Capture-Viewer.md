@@ -10,7 +10,7 @@ Open Test Platform (OTP) Capture Viewer is an integrated tool for uploading, rev
 <br>![Personal access tokens in GitHub](https://github.com/Microsoft/linguisticreview/blob/master/images/Personal%20access%20tokens.GIF)
 4. Generate your token
 ### Run OTP Capture Viewer
-1. Download OTP Capture Viewer from
+1. Download the OTP Capture Viewer [here](https://github.com/Microsoft/linguisticreview/tree/master/OTPCaptureViewer)
 2. Click to run "OTPCaptureViewer.exe"
 <br>![OTP First Screenshot](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPFirstScreen.jpg)
 3. Click the Settings icon at the top left corner
