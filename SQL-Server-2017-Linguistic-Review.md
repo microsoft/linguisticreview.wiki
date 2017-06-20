@@ -2,7 +2,7 @@ If you are passionate about SQL Server and would like to improve the linguistic 
 
 We will provide the SQL Server 2017 CTP2.1 screen captures from the localized versions as well as the English ones. You can see the screen captures side by side using the "OTP Capture Viewer" tool and add your feedback and suggestions in the tool.
 
-### To start the linguistic review process check the steps listed [ here ](https://github.com/Microsoft/linguisticreview/wiki)
+### To start the linguistic review process check the steps listed [here](https://github.com/Microsoft/linguisticreview/wiki)
 
 ### Scope
 This Linguistic review covers 10 languages: Chinese Simplified, Chinese Traditional, French,  German, Italian, Japanese, Korean, Portuguese Brazil, Russian, Spanish.
