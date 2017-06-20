@@ -10,20 +10,20 @@ Open Test Platform (OTP) Capture Viewer is an integrated tool for uploading, rev
 <br>![Personal access tokens in GitHub](https://github.com/Microsoft/linguisticreview/blob/master/images/Personal%20access%20tokens.GIF)
 4. Generate your token
 ### Run OTP Capture Viewer
-1. Download the OTP Capture Viewer [here](https://github.com/Microsoft/linguisticreview/tree/master/OTPCaptureViewer)
+1. Download the OTP Capture Viewer [here](https://github.com/Microsoft/linguisticreview/tree/master/OTPCaptureViewer) to a folder on your local machine.
 2. Click to run "OTPCaptureViewer.exe"
+3. A dialog "User Account Control" pops up, click "Yes"
+4. OTP Capture Viewer dialog will be shown as below: 
 <br>![OTP First Screenshot](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPFirstScreen.jpg)
-3. Click the Settings icon at the top left corner
+5. Click the Settings icon at the top left corner
 <br>![Settings Icon](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPSettingsIcon.jpg)
-4. Copy your GitHub's Personal access tokens and paste into "Github Access Token" box > Click "Connect" button > Wait for the confirmation that you are connected to GitHub.
+6. Copy your GitHub's Personal access tokens and paste into "Github Access Token" box > Click "Connect" button > Wait for the confirmation that you are connected to GitHub.
 <br>![OTP Connection Confirmation](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPConnected.jpg)
-5. Next to the "Review Capture Folder" box, click the "..." button > Select the language you want to review, e.g. French > Click OK
+7. Next to the "Review Capture Folder" box, click the "..." button > Select the language you want to review, e.g. French > Click OK
 <br>![Review Capture Folder](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPReviewCaptureFolder.jpg)
-6. Next to the "Reference Capture Folder" box, click the "..." button  > Select the language you want as a reference, e.g. English > Click OK
+8. Next to the "Reference Capture Folder" box, click the "..." button  > Select the language you want as a reference, e.g. English > Click OK
 <br>![Reference Capture Folder](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPReferenceCaptureFolder.jpg)
-7. Next to the "Log Folder", click the "..." button > Select the folder you want to store the reviewed screenshots, e.g. c:\LinguisticReviewLog
+9. Next to the "Log Folder", click the "..." button > Select the folder you want to store the reviewed screenshots, e.g. c:\LinguisticReviewLog
 <br>![Browse for Folder](https://github.com/Microsoft/linguisticreview/blob/master/images/OTPBrowseForFolder.jpg)
-8. Select the checkbox "Save reference capture side by side with review capture" if you want to save your settings.
-9. Click "OK"
-
-
+10. Select the checkbox "Save reference capture side by side with review capture" if you want to save your settings.
+11. Click "OK"
