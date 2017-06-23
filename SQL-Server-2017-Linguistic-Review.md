@@ -1,4 +1,4 @@
-If you are passionate about SQL Server and would like to improve the linguistic quality, we invite you to participate in the [Linguistic Review](https://github.com/Microsoft/linguisticreview/wiki/Linguistic-Review) and provide your feedback/suggestions.
+If you are passionate about SQL Server and would like to improve the linguistic quality, we invite you to participate in the [Linguistic Review](https://github.com/Microsoft/linguisticreview/wiki) and provide your feedback/suggestions.
 
 We will provide the SQL Server 2017 CTP2.1 screen captures from the localized versions as well as the English ones. You can see the screen captures side by side using the "OTP Capture Viewer" tool and add your feedback and suggestions in the tool.
 
