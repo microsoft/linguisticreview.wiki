@@ -7,7 +7,7 @@ We will provide the screen captures for your product and the review tool "OTP Ca
 
 No need to report untranslated strings as the product may not be 100% translated at the time screen captures were created.
 
-We value your participation and feedback.
+We value your participation and feedback!
 
 
 ## Linguistic Review Process
