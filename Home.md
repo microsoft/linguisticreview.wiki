@@ -10,6 +10,10 @@ We will provide the screen captures for your product and the review tool "OTP Ca
 
 [2. Run the review and provide the feedback](https://github.com/Microsoft/linguisticreview/wiki/How-to-run-the-review-and-provide-feedback-using-OTP-Capture-Viewer)
 
+No need to report untranslated strings as the product may not be 100% translated at the time screen captures were created.
+
+We value your participation and feedback.
+
  
 ### For a list of active projects, see below.
 
